@@ -1,0 +1,243 @@
+{
+ "id": "arcade",
+ "name": "Arcade",
+ "version": 1,
+ "author": "Crafteria-dev",
+ "desc": "Gros pixels, écran cathodique, sons 8 bits et couleurs de borne d’arcade.",
+ "ui": {
+  "accent": "#ff4f9a",
+  "bg": "#0b0716",
+  "panel": "#130c24",
+  "panel2": "#190f30",
+  "elev": "#22153f",
+  "elev2": "#2d1c52",
+  "line": "#2a1b4b",
+  "line2": "#3b2768",
+  "text": "#f2ecff",
+  "text2": "#c9bce6",
+  "muted": "#9a89c0"
+ },
+ "transitions": [
+  {
+   "id": "arcade-pixels",
+   "name": "Pixels au hasard",
+   "sound": "arcade:bonus",
+   "glsl": "vec4 transition(vec2 uv){ float n = 18.0; vec2 g = vec2(floor(n * aspect()), n); vec2 c = floor(uv * g); float r = hash(c); float k = smoothstep(r - 0.05, r + 0.05, progress * 1.1 - 0.05);\n  float flash = k * (1.0 - k) * 4.0; vec4 a = getFrom(uv), b = getTo(uv); vec4 m = mix(a, b, step(0.5, k)); return vec4(m.rgb + flash * vec3(1.0, 0.3, 0.6) * 0.7, max(m.a, flash)); }"
+  },
+  {
+   "id": "arcade-chute",
+   "name": "Colonnes qui tombent",
+   "sound": "arcade:laser",
+   "glsl": "vec4 transition(vec2 uv){ float n = floor(14.0 * aspect()); float c = floor(uv.x * n); float d = hash(vec2(c, 3.0)) * 0.45; float p = clamp((progress - d) / 0.55, 0.0, 1.0); p = p * p;\n  vec2 q = vec2(uv.x, uv.y - p); return q.y >= 0.0 ? getFrom(q) : getTo(uv); }"
+  },
+  {
+   "id": "arcade-cathodique",
+   "name": "Écran cathodique",
+   "sound": "glitch-vhs",
+   "glsl": "vec4 transition(vec2 uv){ float k = sin(progress * PI); vec2 d = uv - 0.5; vec2 q = 0.5 + d * (1.0 + dot(d, d) * k * 0.7); float s = 0.006 * k;\n  vec4 a = vec4(getFrom(q + vec2(s, 0.0)).r, getFrom(q).g, getFrom(q - vec2(s, 0.0)).b, getFrom(q).a); vec4 b = vec4(getTo(q + vec2(s, 0.0)).r, getTo(q).g, getTo(q - vec2(s, 0.0)).b, getTo(q).a);\n  vec4 c = mix(a, b, smoothstep(0.42, 0.58, progress)); float ln = 0.75 + 0.25 * sin(uv.y * 540.0); return vec4(c.rgb * mix(1.0, ln, k) * (1.0 + 0.35 * k), c.a); }"
+  },
+  {
+   "id": "arcade-serpentin",
+   "name": "Serpentin",
+   "sound": "arcade:saut",
+   "glsl": "vec4 transition(vec2 uv){ float rows = 8.0; float cols = floor(rows * aspect()); vec2 c = floor(uv * vec2(cols, rows)); float x = mod(c.y, 2.0) < 1.0 ? c.x : cols - 1.0 - c.x; float i = (c.y * cols + x) / (rows * cols);\n  float t = progress * 1.08; float head = smoothstep(0.05, 0.0, abs(t - i - 0.02)); vec4 m = i < t ? getTo(uv) : getFrom(uv); return vec4(mix(m.rgb, vec3(0.35, 1.0, 0.75), head * step(i, t)), m.a); }"
+  },
+  {
+   "id": "arcade-etoile",
+   "name": "Étoile qui s’ouvre",
+   "sound": "arcade:piece",
+   "thumb": 0.35,
+   "glsl": "float etoile(vec2 p, float r){ float a = atan(p.x, p.y); float k = PI / 5.0; float s = abs(mod(a + k, 2.0 * k) - k); float e = length(p); return e * (cos(s) + sin(s) * 1.35) - r; }\nvec4 transition(vec2 uv){ vec2 q = (uv - 0.5) * vec2(aspect(), 1.0); float e = ease(progress); float a = e * 1.2; q = vec2(cos(a) * q.x - sin(a) * q.y, sin(a) * q.x + cos(a) * q.y); float R = e * length(vec2(aspect(), 1.0)) * 1.3; float d = etoile(q, R);\n  vec4 c = mix(getTo(uv), getFrom(uv), smoothstep(-0.003, 0.003, d)); float bord = smoothstep(0.03, 0.0, abs(d)) * step(0.001, progress) * step(progress, 0.999); return vec4(mix(c.rgb, vec3(1.0, 0.85, 0.3), bord), max(c.a, bord)); }"
+  }
+ ],
+ "titles": [
+  {
+   "id": "arcade-score",
+   "name": "Meilleur score",
+   "cat": "Arcade",
+   "y": -0.32,
+   "animIn": "pop",
+   "animOut": "zoomIn",
+   "text": {
+    "bold": false,
+    "shadowOpacity": 0,
+    "content": "MEILLEUR SCORE",
+    "size": 96,
+    "font": "Bebas Neue",
+    "letterSpacing": 6,
+    "color": "#ffe45c",
+    "strokeWidth": 8,
+    "strokeColor": "#2b0f52"
+   }
+  },
+  {
+   "id": "arcade-pret",
+   "name": "Prêt ?",
+   "cat": "Arcade",
+   "animIn": "bounce",
+   "animOut": "zoomIn",
+   "duration": 1.5,
+   "text": {
+    "bold": false,
+    "shadowOpacity": 0,
+    "content": "PRÊT ?",
+    "size": 180,
+    "font": "Bebas Neue",
+    "color": "#ffffff",
+    "strokeWidth": 10,
+    "strokeColor": "#ff4f9a"
+   }
+  },
+  {
+   "id": "arcade-sous",
+   "name": "Sous-titre arcade",
+   "cat": "Arcade",
+   "sub": true,
+   "y": 0.3,
+   "animIn": "pop",
+   "text": {
+    "bold": true,
+    "shadowOpacity": 0,
+    "content": "Ton sous-titre",
+    "size": 64,
+    "color": "#7dffd4",
+    "strokeWidth": 7,
+    "strokeColor": "#1b0c33"
+   }
+  }
+ ],
+ "files": [
+  {
+   "p": "sons/piece.ogg",
+   "cat": "sfx",
+   "sub": "Sons",
+   "name": "Pièce",
+   "size": 8440,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/saut.ogg",
+   "cat": "sfx",
+   "sub": "Sons",
+   "name": "Saut",
+   "size": 7253,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/laser.ogg",
+   "cat": "sfx",
+   "sub": "Sons",
+   "name": "Laser",
+   "size": 7119,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/explosion.ogg",
+   "cat": "sfx",
+   "sub": "Sons",
+   "name": "Explosion",
+   "size": 13934,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/bonus.ogg",
+   "cat": "sfx",
+   "sub": "Sons",
+   "name": "Bonus",
+   "size": 11106,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/vie.ogg",
+   "cat": "sfx",
+   "sub": "Sons",
+   "name": "Vie en plus",
+   "size": 12531,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/niveau.ogg",
+   "cat": "sfx",
+   "sub": "Sons",
+   "name": "Niveau supérieur",
+   "size": 17513,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/victoire.ogg",
+   "cat": "sfx",
+   "sub": "Sons",
+   "name": "Victoire",
+   "size": 23516,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/defaite.ogg",
+   "cat": "sfx",
+   "sub": "Sons",
+   "name": "Perdu",
+   "size": 22530,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/valider.ogg",
+   "cat": "sfx",
+   "sub": "Sons",
+   "name": "Valider",
+   "size": 6531,
+   "vol": 0.7
+  }
+ ],
+ "sounds": [
+  {
+   "id": "arcade:piece",
+   "name": "Pièce",
+   "file": "sons/piece.ogg"
+  },
+  {
+   "id": "arcade:saut",
+   "name": "Saut",
+   "file": "sons/saut.ogg"
+  },
+  {
+   "id": "arcade:laser",
+   "name": "Laser",
+   "file": "sons/laser.ogg"
+  },
+  {
+   "id": "arcade:explosion",
+   "name": "Explosion",
+   "file": "sons/explosion.ogg"
+  },
+  {
+   "id": "arcade:bonus",
+   "name": "Bonus",
+   "file": "sons/bonus.ogg"
+  },
+  {
+   "id": "arcade:vie",
+   "name": "Vie en plus",
+   "file": "sons/vie.ogg"
+  },
+  {
+   "id": "arcade:niveau",
+   "name": "Niveau supérieur",
+   "file": "sons/niveau.ogg"
+  },
+  {
+   "id": "arcade:victoire",
+   "name": "Victoire",
+   "file": "sons/victoire.ogg"
+  },
+  {
+   "id": "arcade:defaite",
+   "name": "Perdu",
+   "file": "sons/defaite.ogg"
+  },
+  {
+   "id": "arcade:valider",
+   "name": "Valider",
+   "file": "sons/valider.ogg"
+  }
+ ]
+}

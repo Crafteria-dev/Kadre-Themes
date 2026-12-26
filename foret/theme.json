@@ -1,0 +1,20 @@
+{
+ "id": "foret",
+ "name": "Forêt",
+ "version": 1,
+ "author": "Crafteria-dev",
+ "desc": "Interface vert sombre et mousse, douce pour les yeux.",
+ "ui": {
+  "accent": "#478f40",
+  "bg": "#0b120c",
+  "panel": "#111a12",
+  "panel2": "#152117",
+  "elev": "#1c2c1f",
+  "elev2": "#253a29",
+  "line": "#203324",
+  "line2": "#2f4934",
+  "text": "#eaf3e8",
+  "text2": "#bccfb9",
+  "muted": "#879e85"
+ }
+}

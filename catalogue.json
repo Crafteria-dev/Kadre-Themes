@@ -1,0 +1,97 @@
+{
+ "themes": [
+  {
+   "id": "arcade",
+   "name": "Arcade",
+   "author": "Crafteria-dev",
+   "desc": "Gros pixels, écran cathodique, sons 8 bits et couleurs de borne d’arcade.",
+   "version": 1,
+   "size": 130473,
+   "tags": [
+    "5 transitions",
+    "3 styles de titres",
+    "10 sons",
+    "couleurs"
+   ],
+   "colors": [
+    "#0b0716",
+    "#2d1c52",
+    "#ff4f9a"
+   ]
+  },
+  {
+   "id": "bruitages",
+   "name": "Bruitages",
+   "author": "Crafteria-dev",
+   "desc": "Souffles, impacts, clics, papier et appareil photo, libres de droits même pour une vidéo payée.",
+   "version": 1,
+   "size": 603525,
+   "tags": [
+    "31 sons"
+   ]
+  },
+  {
+   "id": "cinema",
+   "name": "Cinéma",
+   "author": "Crafteria-dev",
+   "desc": "Rideau rouge, vieille télé, bandes noires et titres sobres de film.",
+   "version": 1,
+   "size": 0,
+   "tags": [
+    "4 transitions",
+    "2 intros",
+    "3 styles de titres"
+   ]
+  },
+  {
+   "id": "foret",
+   "name": "Forêt",
+   "author": "Crafteria-dev",
+   "desc": "Interface vert sombre et mousse, douce pour les yeux.",
+   "version": 1,
+   "size": 0,
+   "tags": [
+    "couleurs"
+   ],
+   "colors": [
+    "#0b120c",
+    "#253a29",
+    "#478f40"
+   ]
+  },
+  {
+   "id": "neon",
+   "name": "Néon",
+   "author": "Crafteria-dev",
+   "desc": "Tubes lumineux, halos et interface bleu nuit.",
+   "version": 1,
+   "size": 0,
+   "tags": [
+    "3 transitions",
+    "3 styles de titres",
+    "couleurs"
+   ],
+   "colors": [
+    "#050914",
+    "#1a2b4a",
+    "#0a94d6"
+   ]
+  },
+  {
+   "id": "ocean",
+   "name": "Océan",
+   "author": "Crafteria-dev",
+   "desc": "Interface bleu profond et turquoise.",
+   "version": 1,
+   "size": 0,
+   "tags": [
+    "couleurs"
+   ],
+   "colors": [
+    "#071318",
+    "#1d3e49",
+    "#0f9384"
+   ]
+  }
+ ]
+}

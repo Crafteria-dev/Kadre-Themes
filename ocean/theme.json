@@ -1,0 +1,20 @@
+{
+ "id": "ocean",
+ "name": "Océan",
+ "version": 1,
+ "author": "Crafteria-dev",
+ "desc": "Interface bleu profond et turquoise.",
+ "ui": {
+  "accent": "#0f9384",
+  "bg": "#071318",
+  "panel": "#0c1c23",
+  "panel2": "#10242c",
+  "elev": "#163039",
+  "elev2": "#1d3e49",
+  "line": "#193640",
+  "line2": "#254a56",
+  "text": "#e6f4f4",
+  "text2": "#b2cdd0",
+  "muted": "#7d9ea3"
+ }
+}

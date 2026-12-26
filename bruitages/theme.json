@@ -1,0 +1,414 @@
+{
+ "id": "bruitages",
+ "name": "Bruitages",
+ "version": 1,
+ "author": "Crafteria-dev",
+ "desc": "Souffles, impacts, clics, papier et appareil photo, libres de droits même pour une vidéo payée.",
+ "files": [
+  {
+   "p": "sons/souffle-court.ogg",
+   "cat": "sfx",
+   "sub": "Souffles",
+   "name": "Souffle court",
+   "size": 7060,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/souffle-doux.ogg",
+   "cat": "sfx",
+   "sub": "Souffles",
+   "name": "Souffle doux",
+   "size": 7336,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/envoi.ogg",
+   "cat": "sfx",
+   "sub": "Souffles",
+   "name": "Envoi",
+   "size": 7699,
+   "vol": 0.7
+  },
+  {
+   "p": "enregistrements/souffle-profond.mp3",
+   "cat": "sfx",
+   "sub": "Souffles",
+   "name": "Souffle profond",
+   "size": 69196,
+   "vol": 0.7
+  },
+  {
+   "p": "enregistrements/glissement.mp3",
+   "cat": "sfx",
+   "sub": "Souffles",
+   "name": "Glissement",
+   "size": 12211,
+   "vol": 0.7
+  },
+  {
+   "p": "enregistrements/souffles-cartoon.mp3",
+   "cat": "sfx",
+   "sub": "Souffles",
+   "name": "Souffles de dessin animé",
+   "size": 45101,
+   "vol": 0.7
+  },
+  {
+   "p": "enregistrements/baton.mp3",
+   "cat": "sfx",
+   "sub": "Souffles",
+   "name": "Bâton dans l’air",
+   "size": 10124,
+   "vol": 0.7
+  },
+  {
+   "p": "enregistrements/coup-epee.mp3",
+   "cat": "sfx",
+   "sub": "Souffles",
+   "name": "Coup d’épée",
+   "size": 10958,
+   "vol": 0.7
+  },
+  {
+   "p": "enregistrements/impact-doux.mp3",
+   "cat": "sfx",
+   "sub": "Impacts",
+   "name": "Impact doux",
+   "size": 130468,
+   "vol": 0.7
+  },
+  {
+   "p": "enregistrements/impact-cinema.mp3",
+   "cat": "sfx",
+   "sub": "Impacts",
+   "name": "Impact de cinéma",
+   "size": 92463,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/coup-sourd.ogg",
+   "cat": "sfx",
+   "sub": "Impacts",
+   "name": "Coup sourd",
+   "size": 8584,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/choc.ogg",
+   "cat": "sfx",
+   "sub": "Impacts",
+   "name": "Choc",
+   "size": 9552,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/revelation.ogg",
+   "cat": "sfx",
+   "sub": "Impacts",
+   "name": "Révélation",
+   "size": 10817,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/montee.ogg",
+   "cat": "sfx",
+   "sub": "Impacts",
+   "name": "Montée",
+   "size": 18140,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/montee-choc.ogg",
+   "cat": "sfx",
+   "sub": "Impacts",
+   "name": "Montée puis choc",
+   "size": 16801,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/lame.ogg",
+   "cat": "sfx",
+   "sub": "Impacts",
+   "name": "Éclat de lame",
+   "size": 7447,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/clic-souris.ogg",
+   "cat": "sfx",
+   "sub": "Écran",
+   "name": "Clic de souris",
+   "size": 5499,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/touche.ogg",
+   "cat": "sfx",
+   "sub": "Écran",
+   "name": "Touche",
+   "size": 8433,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/clavier.ogg",
+   "cat": "sfx",
+   "sub": "Écran",
+   "name": "Clavier",
+   "size": 8117,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/tic.ogg",
+   "cat": "sfx",
+   "sub": "Écran",
+   "name": "Tic",
+   "size": 4780,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/erreur.ogg",
+   "cat": "sfx",
+   "sub": "Écran",
+   "name": "Erreur",
+   "size": 10693,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/toc-toc.ogg",
+   "cat": "sfx",
+   "sub": "Écran",
+   "name": "Toc toc",
+   "size": 8792,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/photo.ogg",
+   "cat": "sfx",
+   "sub": "Objets",
+   "name": "Appareil photo",
+   "size": 8969,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/rafale-photo.ogg",
+   "cat": "sfx",
+   "sub": "Objets",
+   "name": "Rafale photo",
+   "size": 12705,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/papier.ogg",
+   "cat": "sfx",
+   "sub": "Objets",
+   "name": "Papier qui glisse",
+   "size": 7221,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/page-suivante.ogg",
+   "cat": "sfx",
+   "sub": "Objets",
+   "name": "Page suivante",
+   "size": 10257,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/page-retour.ogg",
+   "cat": "sfx",
+   "sub": "Objets",
+   "name": "Page précédente",
+   "size": 9967,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/tiroir-ouvert.ogg",
+   "cat": "sfx",
+   "sub": "Objets",
+   "name": "Tiroir ouvert",
+   "size": 11563,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/tiroir-ferme.ogg",
+   "cat": "sfx",
+   "sub": "Objets",
+   "name": "Tiroir fermé",
+   "size": 12157,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/bouchon.ogg",
+   "cat": "sfx",
+   "sub": "Objets",
+   "name": "Bouchon",
+   "size": 8750,
+   "vol": 0.7
+  },
+  {
+   "p": "sons/ciseaux.ogg",
+   "cat": "sfx",
+   "sub": "Objets",
+   "name": "Ciseaux",
+   "size": 11665,
+   "vol": 0.7
+  }
+ ],
+ "sounds": [
+  {
+   "id": "bruitages:souffle-court",
+   "name": "Souffle court",
+   "file": "sons/souffle-court.ogg"
+  },
+  {
+   "id": "bruitages:souffle-doux",
+   "name": "Souffle doux",
+   "file": "sons/souffle-doux.ogg"
+  },
+  {
+   "id": "bruitages:envoi",
+   "name": "Envoi",
+   "file": "sons/envoi.ogg"
+  },
+  {
+   "id": "bruitages:souffle-profond",
+   "name": "Souffle profond",
+   "file": "enregistrements/souffle-profond.mp3"
+  },
+  {
+   "id": "bruitages:glissement",
+   "name": "Glissement",
+   "file": "enregistrements/glissement.mp3"
+  },
+  {
+   "id": "bruitages:souffles-cartoon",
+   "name": "Souffles de dessin animé",
+   "file": "enregistrements/souffles-cartoon.mp3"
+  },
+  {
+   "id": "bruitages:baton",
+   "name": "Bâton dans l’air",
+   "file": "enregistrements/baton.mp3"
+  },
+  {
+   "id": "bruitages:coup-epee",
+   "name": "Coup d’épée",
+   "file": "enregistrements/coup-epee.mp3"
+  },
+  {
+   "id": "bruitages:impact-doux",
+   "name": "Impact doux",
+   "file": "enregistrements/impact-doux.mp3"
+  },
+  {
+   "id": "bruitages:impact-cinema",
+   "name": "Impact de cinéma",
+   "file": "enregistrements/impact-cinema.mp3"
+  },
+  {
+   "id": "bruitages:coup-sourd",
+   "name": "Coup sourd",
+   "file": "sons/coup-sourd.ogg"
+  },
+  {
+   "id": "bruitages:choc",
+   "name": "Choc",
+   "file": "sons/choc.ogg"
+  },
+  {
+   "id": "bruitages:revelation",
+   "name": "Révélation",
+   "file": "sons/revelation.ogg"
+  },
+  {
+   "id": "bruitages:montee",
+   "name": "Montée",
+   "file": "sons/montee.ogg"
+  },
+  {
+   "id": "bruitages:montee-choc",
+   "name": "Montée puis choc",
+   "file": "sons/montee-choc.ogg"
+  },
+  {
+   "id": "bruitages:lame",
+   "name": "Éclat de lame",
+   "file": "sons/lame.ogg"
+  },
+  {
+   "id": "bruitages:clic-souris",
+   "name": "Clic de souris",
+   "file": "sons/clic-souris.ogg"
+  },
+  {
+   "id": "bruitages:touche",
+   "name": "Touche",
+   "file": "sons/touche.ogg"
+  },
+  {
+   "id": "bruitages:clavier",
+   "name": "Clavier",
+   "file": "sons/clavier.ogg"
+  },
+  {
+   "id": "bruitages:tic",
+   "name": "Tic",
+   "file": "sons/tic.ogg"
+  },
+  {
+   "id": "bruitages:erreur",
+   "name": "Erreur",
+   "file": "sons/erreur.ogg"
+  },
+  {
+   "id": "bruitages:toc-toc",
+   "name": "Toc toc",
+   "file": "sons/toc-toc.ogg"
+  },
+  {
+   "id": "bruitages:photo",
+   "name": "Appareil photo",
+   "file": "sons/photo.ogg"
+  },
+  {
+   "id": "bruitages:rafale-photo",
+   "name": "Rafale photo",
+   "file": "sons/rafale-photo.ogg"
+  },
+  {
+   "id": "bruitages:papier",
+   "name": "Papier qui glisse",
+   "file": "sons/papier.ogg"
+  },
+  {
+   "id": "bruitages:page-suivante",
+   "name": "Page suivante",
+   "file": "sons/page-suivante.ogg"
+  },
+  {
+   "id": "bruitages:page-retour",
+   "name": "Page précédente",
+   "file": "sons/page-retour.ogg"
+  },
+  {
+   "id": "bruitages:tiroir-ouvert",
+   "name": "Tiroir ouvert",
+   "file": "sons/tiroir-ouvert.ogg"
+  },
+  {
+   "id": "bruitages:tiroir-ferme",
+   "name": "Tiroir fermé",
+   "file": "sons/tiroir-ferme.ogg"
+  },
+  {
+   "id": "bruitages:bouchon",
+   "name": "Bouchon",
+   "file": "sons/bouchon.ogg"
+  },
+  {
+   "id": "bruitages:ciseaux",
+   "name": "Ciseaux",
+   "file": "sons/ciseaux.ogg"
+  }
+ ]
+}
